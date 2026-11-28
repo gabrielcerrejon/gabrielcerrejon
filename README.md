@@ -2,9 +2,9 @@
 <div align="center">
 
 <!--
-  <!-- Animación de máquina de escribir -->
+
   <a href="https://vaxur.es">
-    <img src="https://readme-typing-svg.demolab.com?font=SF+pro&weight=500&size=20&pause=1000&color=08373A&center=true&vCenter=true&width=550&lines=%3E+Aerospace%2C+Engnineering_%3B%3E+Everyday,+ better._%3B%3E+vaxur.es_" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=SF&weight=500&size=20&pause=1000&color=08373A&center=true&vCenter=true&width=550&lines=%3E+Aerospace%2C+Engnineering_%3B%3E+Everyday,+ better._%3B%3E+vaxur.es_" alt="Typing SVG" />
   </a>
 
   <p><i>Aerospace Engineer. Everyday, better.</i></p>
